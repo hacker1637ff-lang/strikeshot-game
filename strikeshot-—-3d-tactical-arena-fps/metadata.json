@@ -1,0 +1,6 @@
+{
+  "name": "STRIKESHOT — 3D Tactical Arena FPS",
+  "description": "Fast-paced browser 3D first-person arena shooter with weapon classes, tactical movement, smart AI bots, and multiple maps and game modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
